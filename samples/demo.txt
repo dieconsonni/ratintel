@@ -1,0 +1,2 @@
+393000000000:100000000000001:Mario:Rossi:male:Roma, Italy::Married:Demo Srl::mario.rossi@example.com:01/01/1990
+393000000001:100000000000002:Lucia:Bianchi:female:Milano, Italy::Single:::lucia.bianchi@example.com:02/02/1992
